@@ -33,7 +33,7 @@
     "lint:fix": "eslint . --fix"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.9.1",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^9.14.0",
     "@playwright/test": "^1.63.0",
     "@types/node": "^20.12.7",
